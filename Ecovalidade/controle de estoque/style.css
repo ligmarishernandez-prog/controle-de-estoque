@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    max-width: 1250px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    overflow: hidden;
+    color: #1e2937;
+}
+header {
+    background: linear-gradient(90deg, #1e40af, #3b82f6);
+    color: white;
+    padding: 25px 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+header h1 { font-size: 32px; font-weight: 700; }
+
+.main { padding: 35px; }
+
+.form-container {
+    background: #f8fafc;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 140px;
+    gap: 18px;
+}
+label { display: block; margin-bottom: 6px; font-weight: 600; color: #334155; }
+input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 16px;
+}
+input:focus { outline: none; border-color: #3b82f6; }
+
+/* Campo de Busca */
+.search-container {
+    margin-bottom: 25px;
+    position: relative;
+}
+.search-container input {
+    padding-left: 50px;
+    font-size: 17px;
+}
+.search-container::before {
+    content: "🔍";
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #64748b;
+}
+
+button {
+    padding: 14px 24px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+button:hover { background: #1e40af; transform: translateY(-2px); }
+
+h2 { color: #1e40af; margin-bottom: 18px; font-size: 26px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+th {
+    background: #1e40af;
+    color: white;
+    padding: 18px 15px;
+    text-align: left;
+    font-weight: 600;
+}
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+tr:hover { background: #f1f5f9; }
+.low-stock { background: #fef3c7; color: #b45309; font-weight: 600; }
+
+.actions button {
+    margin-right: 6px;
+    padding: 7px 12px;
+    font-size: 14px;
+}
+.btn-delete { background: #ef4444; }
+.btn-delete:hover { background: #b91c1c; }
+
+.empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #64748b;
+}
+.footer {
+    padding: 20px 35px;
+    background: #f8fafc;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #64748b;
+}
+.total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e40af;
+}
